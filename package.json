@@ -1,0 +1,8 @@
+{
+  "name": "csie-isles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "逢甲資工島 · 政策島 —— 單一 HTML 的 Three.js 3D 互動城市，加上 Vercel + Upstash Redis 參訪紀錄",
+  "type": "module",
+  "engines": { "node": ">=18" }
+}
